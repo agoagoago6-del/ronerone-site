@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  
+  <!-- 手書きフォント -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Yomogi&display=swap" rel="stylesheet">
+
+  <meta charset="UTF-8">
+  <title>ありがとう</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+  <h1>ありがとう！</h1>
+
+  <p>名前：{{ name }}</p>
+  <p>メッセージ：{{ message }}</p>
+
+  <a href="/">戻る</a>
+</body>
+</html>

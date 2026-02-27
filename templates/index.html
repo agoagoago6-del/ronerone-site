@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block title %}ロネロネ星アンケート{% endblock %}
+
+{% block content %}
+
+
+<h1>ロネロネ星へようこそ</h1>
+
+<section class="gallery">
+  <img src="{{ url_for('static', filename='img/pic1.png') }}" alt="">
+  <img src="{{ url_for('static', filename='img/pic2.png') }}" alt="">
+  <img src="{{ url_for('static', filename='img/pic3.png') }}" alt="">
+</section>
+
+
+<div class="card">
+
+  <div class="form-area">
+
+    <img src="{{ url_for('static', filename='img/logo.png') }}" class="logo">
+    
+    <h1>ロネロネ星アンケート</h1>
+
+    <form method="post">
+      <label>名前：</label>
+      <input type="text" name="name">
+
+      <label>メッセージ：</label>
+      <textarea name="message"></textarea>
+
+      <button type="submit">送信</button>
+    </form>
+  </div>
+
+  <div class="font-area">
+    <hr>
+    <h2>フォント比較</h2>
+
+    <p class="yomogi">Yomogi：ロネロネ星アンケート</p>
+    <p class="zenkurenaido">Zen Kurenaido：ロネロネ星アンケート</p>
+    <p class="hachimarupop">Hachi Maru Pop：ロネロネ星アンケート</p>
+    <p class="mochiy">Mochiy Pop One：ロネロネ星アンケート</p>
+    <p class="zenmaru">Zen Maru Gothic：ロネロネ星アンケート</p>
+  </div>
+
+</div>
+
+{% endblock %}

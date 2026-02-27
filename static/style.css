@@ -1,0 +1,106 @@
+:root {
+  --bg-color: #eaf6ff;       /* うすい水色 */
+  --card-color: #ffeef5;     /* うすいピンク */
+  --accent-color: #8b9cff;
+  --text-color: #444466;
+}
+
+body {
+  font-family: "Zen Maru Gothic", sans-serif;
+  margin: 0;
+  padding: 40px 20px;
+  line-height: 1.6;
+  color: var(--text-color);
+
+  background:
+    url("img/logo.png") repeat,
+    linear-gradient(135deg, #eaf6ff, #fff0f8, #f0fff6);
+
+  background-size: 30px, cover;
+}
+  margin: 0;
+  padding: 40px 20px;
+  line-height: 1.6;
+  color: var(--text-color);
+}
+
+.card {
+  max-width: 420px;
+  margin: 60px auto;
+   border-radius: 24px;
+  box-shadow: 0 10px 25px rgba(120, 150, 255, 0.15);
+  padding: 32px;
+  background: var(--card-color); 
+  text-align: center;
+}
+.logo {
+  width: 120px;
+  display: block;
+  margin: 0 auto 20px auto;
+}
+.form-area {
+  background: linear-gradient(135deg, #fff9cc, #ffeef5);
+  padding: 30px 20px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+}
+
+.font-area {
+  background: linear-gradient(135deg, #eaf6ff, #f0fff6);
+  padding: 30px 20px;
+  border-radius: 20px;
+}
+input,
+textarea {
+  width: 80%;
+  display: block;
+  margin: 8px auto 16px auto;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #f5e98a;
+  background: #fff9cc;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 3px rgba(139, 156, 255, 0.2);
+}
+
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: var(--accent-color);
+}
+
+button {
+  padding: 12px 24px;
+  background: var(--accent-color);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* ===== ギャラリー ===== */
+
+.gallery {
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
+}
+
+.gallery img {
+  width: 200px;
+  border-radius: 20px;
+}
